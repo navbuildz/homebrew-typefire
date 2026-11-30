@@ -4,8 +4,7 @@ cask "typefire" do
   version "7.1.0"
   sha256 "98decf01255f8baca3967a42d14c847e031c060f31393662c49461c9d2376006"
 
-  url "https://github.com/navbuildz/typefire-builds/releases/download/v#{version}/TypeFire_#{version}_universal.dmg",
-      verified: "github.com/navbuildz/typefire-builds/"
+  url "https://github.com/navbuildz/typefire-builds/releases/download/v#{version}/TypeFire_#{version}_universal.dmg"
   name "TypeFire"
   desc "Text expander, clipboard history and Markdown notes"
   homepage "https://typefire.app/"
@@ -16,7 +15,7 @@ cask "typefire" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "TypeFire.app"
 
